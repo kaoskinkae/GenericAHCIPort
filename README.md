@@ -4,6 +4,8 @@
 >
 > **theracermaster** created GenericAHCIPort. The archived `Info.plist` identifies the bundle as `xyz.racermaster.GenericAHCIPort` and credits theracermaster for version 1.0.0. This guide documents the Gigabyte board configuration.
 
+[![version · 1.0.0](https://img.shields.io/badge/version-1.0.0-166b72?style=flat)](https://github.com/kaoskinkae/GenericAHCIPort/releases) [![GitHub release downloads](https://img.shields.io/github/downloads/kaoskinkae/GenericAHCIPort/total?label=downloads&color=385878)](https://github.com/kaoskinkae/GenericAHCIPort/releases)
+
 This configuration targets drives attached to the gray **GSATA3 6 and 7** ports. On the example system, macOS either missed these drives or displayed them as external disks.
 
 | Component | Reference hardware |
