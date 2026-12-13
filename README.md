@@ -11,7 +11,7 @@ This configuration targets drives attached to the gray **GSATA3 6 and 7** ports.
 ## Test with OpenCore
 
 1. Keep a bootable copy of your working EFI on a separate USB drive. Confirm the affected drive is on the Marvell controller.
-2. Locate `GenericAHCIPort.kext` in the [release assets](https://github.com/kaoskinkae/GenericAHCIPort/releases). Copy it to `EFI/OC/Kexts/` on the test EFI.
+2. Locate `GenericAHCIPort.kext` in [GenericAHCIPort.kext.zip (1.0.0)](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0). Copy it to `EFI/OC/Kexts/` on the test EFI.
 3. Open `config.plist` in ProperTree and run **OC Snapshot** on the OC directory. Review the changes, including any unrelated entries.
 4. Confirm the new entry under **Kernel → Add** is enabled. Save and boot the test EFI.
 5. Check the drive in System Information and Disk Utility. Verify detection and internal status separately. If a previously visible disk disappears, return to the original EFI.
