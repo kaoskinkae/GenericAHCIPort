@@ -8,6 +8,14 @@ This configuration targets drives attached to the gray **GSATA3 6 and 7** ports.
 | SATA controller | Marvell 88SE9172, 6 Gb/s |
 | Bootloader | OpenCore (instructions below) or Clover |
 
+## Kext history
+
+One archive is available. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
+
+| File date | Kext version | Release | ZIP download | Uploaded |
+| --- | --- | --- | --- | --- |
+| 2017-07-30 | 1.0.0 | [1.0.0](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0) | [GenericAHCIPort.kext.zip](https://github.com/kaoskinkae/GenericAHCIPort/releases/download/1.0.0/GenericAHCIPort.kext.zip) | 2025-04-19 |
+
 ## Test with OpenCore
 
 1. Keep a bootable copy of your working EFI on a separate USB drive. Confirm the affected drive is on the Marvell controller.
