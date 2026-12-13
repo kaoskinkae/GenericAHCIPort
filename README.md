@@ -1,5 +1,9 @@
 # GenericAHCIPort for the Gigabyte GA-Z77X-D3H
 
+> **Original work and credits**
+>
+> **theracermaster** created GenericAHCIPort. The archived `Info.plist` identifies the bundle as `xyz.racermaster.GenericAHCIPort` and credits theracermaster for version 1.0.0. This guide documents the Gigabyte board configuration.
+
 This configuration targets drives attached to the gray **GSATA3 6 and 7** ports. On the example system, macOS either missed these drives or displayed them as external disks.
 
 | Component | Reference hardware |
@@ -27,3 +31,5 @@ One archive is available. The file date is the modification date of the main kex
 ![Screenshot](https://github.com/user-attachments/assets/8e01b08f-21b4-4f70-bf27-e94988714255)
 
 Based on the Hackintosh community's work on generic AHCI controllers.
+
+[Verify the ZIP checksum](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#genericahciport) · [Creator directory](https://github.com/kaoskinkae/kaoskinkae/blob/main/CREDITS.md)
