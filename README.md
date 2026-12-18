@@ -16,16 +16,18 @@ This configuration targets drives attached to the gray **GSATA3 6 and 7** ports.
 
 ## Kext history
 
-One archive is available. The file date is the modification date of the main kext’s `Info.plist` inside the ZIP. It may differ from the original build date. Upload dates use UTC.
+**[Download GenericAHCIPort-1.0.0-RELEASE.zip](https://github.com/kaoskinkae/GenericAHCIPort/releases/download/1.0.0/GenericAHCIPort-1.0.0-RELEASE.zip)** · Latest in this archive · [SHA-256](https://github.com/kaoskinkae/kaoskinkae/blob/main/CHECKSUMS.md#genericahciport)
 
-| File date | Kext version | Release | ZIP download | Uploaded |
+| Release | Kext version | File date | Uploaded (UTC) | Download |
 | --- | --- | --- | --- | --- |
-| 2017-07-30 | 1.0.0 | [1.0.0](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0) | [GenericAHCIPort.kext.zip](https://github.com/kaoskinkae/GenericAHCIPort/releases/download/1.0.0/GenericAHCIPort.kext.zip) | 2025-04-19 |
+| [1.0.0](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0) | 1.0.0 | 2017-07-30 | 2025-04-19 | [ZIP ↓](https://github.com/kaoskinkae/GenericAHCIPort/releases/download/1.0.0/GenericAHCIPort-1.0.0-RELEASE.zip) |
+
+<sub>File dates come from the main kext’s `Info.plist` modification time. The ZIP name follows the release tag. The version inside the kext may differ.</sub>
 
 ## Test with OpenCore
 
 1. Keep a bootable copy of your working EFI on a separate USB drive. Confirm the affected drive is on the Marvell controller.
-2. Locate `GenericAHCIPort.kext` in [GenericAHCIPort.kext.zip (1.0.0)](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0). Copy it to `EFI/OC/Kexts/` on the test EFI.
+2. Locate `GenericAHCIPort.kext` in [GenericAHCIPort-1.0.0-RELEASE.zip](https://github.com/kaoskinkae/GenericAHCIPort/releases/tag/1.0.0). Copy it to `EFI/OC/Kexts/` on the test EFI.
 3. Open `config.plist` in ProperTree and run **OC Snapshot** on the OC directory. Review the changes, including any unrelated entries.
 4. Confirm the new entry under **Kernel → Add** is enabled. Save and boot the test EFI.
 5. Check the drive in System Information and Disk Utility. Verify detection and internal status separately. If a previously visible disk disappears, return to the original EFI.
